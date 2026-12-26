@@ -34,7 +34,7 @@ export default defineConfig({
 			entryRoot: "src",
 			exclude: [], // Exclude specific files or directories
 			include: ["src"], // Specify your source files
-			outDir: "dist/types", // Output directory for type definitions
+			outDirs: "dist/types", // Output directory for type definitions
 			insertTypesEntry: true, // Insert a types entry file
 		}),
 	],
